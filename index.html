@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background-color: #964B00;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .nav {
+            background-color: #786C3B;
+            padding: 10px;
+            text-align: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .nav a:hover {
+            color: #ccc;
+        }
+        .main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .main img {
+            width: 100%;
+            max-width: 400px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        .menu {
+            margin: 20px;
+        }
+        .menu h2 {
+            margin-top: 0;
+        }
+        .menu-item {
+            margin-bottom: 20px;
+        }
+        .footer {
+            background-color: #964B00;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Cafe Delight</h1>
+    </div>
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="main">
+        <img src="https://source.unsplash.com/400x200/?cafe" alt="Cafe Image">
+        <div class="menu">
+            <h2>Our Menu</h2>
+            <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>A rich and creamy coffee drink made with espresso, steamed milk, and foam.</p>
+                <p>$4.50</p>
+            </div>
+            <div class="menu-item">
+                <h3>Latte</h3>
+                <p>A comforting drink made with espresso and steamed milk, topped with a layer of foam.</p>
+                <p>$4.25</p>
+            </div>
+            <div class="menu-item">
+                <h3>Mocha</h3>
+                <p>A decadent drink made with espresso, steamed milk, and chocolate syrup, topped with whipped cream.</p>
+                <p>$5.00</p>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+        &copy; 2023 Cafe Delight
+    </div>
+
+    <script>
+        // Add event listener to nav links
+        document.querySelectorAll('.nav a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                alert(`You clicked on ${link.textContent}`);
+            });
+        });
+    </script>
+</body>
+</html>
